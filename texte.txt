@@ -1,0 +1,10 @@
+mon-app/
+│
+├─ index.html          → Page d'accueil / login
+├─ respiration.html    → Page de la simulation de respiration
+├─ style.css           → Styles communs
+├─ script.js           → Scripts JS pour login et respiration
+└─ images/
+    ├─ bulle.png       → Bulle transparente
+    └─ fond_topo.png   → Animation zones topographiques
+    

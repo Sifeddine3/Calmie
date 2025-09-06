@@ -1,0 +1,54 @@
+// === Login ===
+const appleLogin = document.getElementById('appleLogin');
+const googleLogin = document.getElementById('googleLogin');
+const mailLogin = document.getElementById('mailLogin');
+
+function fakeLogin(method) {
+  alert(`Connecté avec ${method} !`);
+  window.location.href = "respiration.html";
+}
+
+if(appleLogin) appleLogin.addEventListener('click',()=>fakeLogin('Apple'));
+if(googleLogin) googleLogin.addEventListener('click',()=>fakeLogin('Google'));
+if(mailLogin) mailLogin.addEventListener('click',()=>fakeLogin('Mail'));
+
+// === Respiration ===
+const startBtn = document.getElementById('start');
+const circle = document.getElementById('circle');
+const text = document.getElementById('text');
+
+if(startBtn){
+  let cycles = 0;
+
+  startBtn.addEventListener('click',()=>{
+    cycles = 0;
+    startBtn.style.display="none";
+    runCycle();
+  });
+
+  function runCycle(){
+    if(cycles>=3){
+      text.textContent = "✅ Bien joué, tu as terminé !";
+      startBtn.style.display="inline-block";
+      return;
+    }
+    // Inspire 4s
+    text.textContent="🌬 Inspire (4s)";
+    circle.style.transition="transform 4s linear";
+    circle.style.transform="scale(1.5)";
+    setTimeout(()=>{
+      // Retiens 7s
+      text.textContent="⏸ Retiens (7s)";
+      setTimeout(()=>{
+        // Expire 8s
+        text.textContent="💨 Expire (8s)";
+        circle.style.transition="transform 8s linear";
+        circle.style.transform="scale(1)";
+        setTimeout(()=>{
+          cycles++;
+          runCycle();
+        },8000);
+      },7000);
+    },4000);
+  }
+}

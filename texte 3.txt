@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Respiration Anti-Stress</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-animation"></div>
+  <div class="respiration-container">
+    <h1>🌿 Routine anti-stress</h1>
+    <div id="circle-container">
+      <img src="images/bulle.png" id="circle" alt="Bulle de respiration">
+    </div>
+    <div id="text">Prêt ?</div>
+    <button id="start">Commencer</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

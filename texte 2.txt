@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bien-être Mental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-animation"></div>
+  <div class="login-container">
+    <h1>Bienvenue 🌿</h1>
+    <p>Connecte-toi pour commencer ta routine</p>
+    <button class="login-btn" id="appleLogin">Se connecter avec Apple</button>
+    <button class="login-btn" id="googleLogin">Se connecter avec Google</button>
+    <button class="login-btn" id="mailLogin">Se connecter avec Mail</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
